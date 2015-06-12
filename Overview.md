@@ -4,7 +4,7 @@
 ### Rule
 Užívateľ si vytvára pravidlá, podľa ktorých sa mu platby automaticky kategorizujú.  
 Užívateľ si môže definovať pravidlá podľa:
-* **čísla účtu** - číslo účtu v pridávanej platbe sa zhode s číslom účtu pravidla
+* **čísla účtu** - číslo účtu v pridávanej platbe sa zhoduje s číslom účtu pravidla
 * **výskytu výrazu v poznámke** - v poznámke pridávanej platby sa nachádza výraz definovaný v pravidle 
  
 _Pravidlo podľa čísla účtu má prednosť pred pravidlom s výrazom v poznámke._
